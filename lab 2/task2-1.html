@@ -1,0 +1,46 @@
+<html>
+
+<head>
+    <title>Registration form</title>
+</head>
+
+<body>
+    <form>
+        <label for="fullname">Fullname:</label>
+        <input type="text" name="full name" id="fullname" required>
+        <br><br>
+
+        <label for="password">password:</label>
+        <input type="password" name="password" id="password" required>
+        <br><br>
+        <label for="dob">Date of birth:</label>
+        <input type="Date" name="dob" id="dob" required>
+        <br><br>
+        <label for="image">choose your photo:</label>
+        <input type="image" name="photo" id="photo" required>
+        <br><br>
+
+        <label for="gender">gender:</label>
+        <input type="radio" name="gender" id="male" value="male" required>
+        <label for="male">male</label>
+        <input type="radio" name="gender" id="female" value="female" required>
+        <label for="female">female</label>
+        <br><br>
+        <label for="country">country:</label>
+        <select name="country" id="country" required>                       
+            <option value="india">India</option>
+            <option value="pakistan">Pakistan</option>
+            <option value="srilanka">Sri Lanka</option>
+            <option value="nepal">Nepal</option>
+        </select>
+        <br><br>
+        <label for="address">address:</label>
+        <textarea name="address" id="address" cols="30" rows="10" required></textarea>
+        <br><br>
+
+        <input type="submit" value="submit">
+        <input type="reset" value="reset">
+    </form>
+</body>
+
+</html>

@@ -1,8 +1,33 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-	<key>URL</key>
-	<string>https://github.com/Nusrat-Jahan-Nishat/WebTech/blob/main/LabTask3/script.js</string>
-</dict>
-</plist>
+let books = [];
+
+function addBook() {
+    let book = document.getElementById("book").value;
+
+    if (book == "") {
+        alert("Please enter a book title.");
+        return;
+    }
+
+    if (books.length >= 3) {
+        alert("You can borrow a maximum of 3 books.");
+        return;
+    }
+
+    books.push(book);
+    document.getElementById("book").value = "";
+    alert("Book Added");
+}
+
+function confirmBorrow() {
+    let name = document.getElementById("studentName").value;
+
+    if (name == "" || books.length == 0) {
+        alert("Please enter your name and at least one book.");
+        return;
+    }
+
+    localStorage.setItem("name", name);
+    localStorage.setItem("books", JSON.stringify(books));
+
+    window.location.href = "receipt.html";
+}

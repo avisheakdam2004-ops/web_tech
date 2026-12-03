@@ -1,8 +1,37 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-	<key>URL</key>
-	<string>https://github.com/Nusrat-Jahan-Nishat/WebTech/blob/main/LabTask3/style.css</string>
-</dict>
-</plist>
+body {
+    margin: 0;
+    padding: 40px;
+    background-color: #f5f5f5;
+    color: #333;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 25px;
+    color: #0066cc;
+}
+
+input[type="text"] {
+    width: 300px;
+    margin-top: 5px;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+button {
+    margin: 5px;
+    padding: 8px 15px;
+    color: white;
+    cursor: pointer;
+}
+
+#receipt {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    background-color: white;
+    text-align: left;
+}

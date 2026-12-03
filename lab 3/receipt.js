@@ -1,8 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-	<key>URL</key>
-	<string>https://github.com/Nusrat-Jahan-Nishat/WebTech/blob/main/LabTask3/receipt.js</string>
-</dict>
-</plist>
+let name = localStorage.getItem("name") || "";
+let books = JSON.parse(localStorage.getItem("books")) || [];
+
+let totalDeposit = books.length * 200;
+
+let result = "Name: " + name + "<br><br>";
+result += "Books:<br>";
+
+for (let i = 0; i < books.length; i++) {
+    result += books[i] + "<br>";
+}
+
+result += "<br>Total Deposit: " + totalDeposit + " Taka";
+
+document.getElementById("receipt").innerHTML = result;
+
+function goBack() {
+    window.location.href = "index.html";
+}
